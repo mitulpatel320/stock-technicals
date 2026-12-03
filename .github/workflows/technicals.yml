@@ -1,0 +1,36 @@
+name: Daily technical scan
+
+on:
+  schedule:
+    # 5:17 PM IST after market close, and 7:13 AM IST as a backup (times in UTC)
+    - cron: "47 11 * * 1-5"
+    - cron: "43 1 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: technicals
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/technicals.py
+      - name: Commit results
+        run: |
+          git config user.name "technicals-bot"
+          git config user.email "technicals-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Technical scan $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M IST')"
+          git push
