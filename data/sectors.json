@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:45+05:30",
+ "generated_at": "2026-12-04T01:46+05:30",
  "price_date": "2026-12-02",
  "sectors": [
   {
@@ -103,16 +103,6 @@
    "leaders": "RVNL, LT"
   },
   {
-   "industry": "Power",
-   "n": 11,
-   "chg_1d": -0.8,
-   "chg_5d": -0.48,
-   "chg_1m": 0.12,
-   "up_pct": 0.0,
-   "avg_score": 2.9,
-   "leaders": "NHPC, JSWENERGY, NTPC"
-  },
-  {
    "industry": "Consumer Durables",
    "n": 9,
    "chg_1d": -0.43,
@@ -131,6 +121,16 @@
    "up_pct": 32.0,
    "avg_score": 5.2,
    "leaders": "MCX, TATAINVEST, BAJAJHLDNG"
+  },
+  {
+   "industry": "Power",
+   "n": 10,
+   "chg_1d": -0.81,
+   "chg_5d": -0.75,
+   "chg_1m": -0.25,
+   "up_pct": 0.0,
+   "avg_score": 2.6,
+   "leaders": "NHPC, JSWENERGY, NLCINDIA"
   },
   {
    "industry": "Automobile and Auto Components",
