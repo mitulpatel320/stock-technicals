@@ -1,0 +1,251 @@
+symbol,name,industry,index
+ABB,ABB India Ltd.,Capital Goods,Nifty 100
+ADANIENSOL,Adani Energy Solutions Ltd.,Power,Nifty 100
+ADANIENT,Adani Enterprises Ltd.,Metals & Mining,Nifty 100
+ADANIGREEN,Adani Green Energy Ltd.,Power,Nifty 100
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,Nifty 100
+ADANIPOWER,Adani Power Ltd.,Power,Nifty 100
+AMBUJACEM,Ambuja Cements Ltd.,Construction Materials,Nifty 100
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,Nifty 100
+ASIANPAINT,Asian Paints Ltd.,Consumer Durables,Nifty 100
+DMART,Avenue Supermarts Ltd.,Consumer Services,Nifty 100
+AXISBANK,Axis Bank Ltd.,Financial Services,Nifty 100
+BSE,BSE Ltd.,Financial Services,Nifty 100
+BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,Nifty 100
+BAJFINANCE,Bajaj Finance Ltd.,Financial Services,Nifty 100
+BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,Nifty 100
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,Financial Services,Nifty 100
+BANKBARODA,Bank of Baroda,Financial Services,Nifty 100
+BEL,Bharat Electronics Ltd.,Capital Goods,Nifty 100
+BPCL,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,Nifty 100
+BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,Nifty 100
+BOSCHLTD,Bosch Ltd.,Automobile and Auto Components,Nifty 100
+BRITANNIA,Britannia Industries Ltd.,Fast Moving Consumer Goods,Nifty 100
+CGPOWER,CG Power and Industrial Solutions Ltd.,Capital Goods,Nifty 100
+CANBK,Canara Bank,Financial Services,Nifty 100
+CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,Financial Services,Nifty 100
+CIPLA,Cipla Ltd.,Healthcare,Nifty 100
+COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,Nifty 100
+CUMMINSIND,Cummins India Ltd.,Capital Goods,Nifty 100
+DLF,DLF Ltd.,Realty,Nifty 100
+DIVISLAB,Divi's Laboratories Ltd.,Healthcare,Nifty 100
+DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,Nifty 100
+EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,Nifty 100
+ETERNAL,Eternal Ltd.,Consumer Services,Nifty 100
+GAIL,GAIL (India) Ltd.,Oil Gas & Consumable Fuels,Nifty 100
+GODREJCP,Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,Nifty 100
+GRASIM,Grasim Industries Ltd.,Construction Materials,Nifty 100
+HCLTECH,HCL Technologies Ltd.,Information Technology,Nifty 100
+HDFCAMC,HDFC Asset Management Company Ltd.,Financial Services,Nifty 100
+HDFCBANK,HDFC Bank Ltd.,Financial Services,Nifty 100
+HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,Nifty 100
+HINDALCO,Hindalco Industries Ltd.,Metals & Mining,Nifty 100
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,Nifty 100
+HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,Nifty 100
+HINDZINC,Hindustan Zinc Ltd.,Metals & Mining,Nifty 100
+POWERINDIA,Hitachi Energy India Ltd.,Capital Goods,Nifty 100
+HYUNDAI,Hyundai Motor India Ltd.,Automobile and Auto Components,Nifty 100
+ICICIBANK,ICICI Bank Ltd.,Financial Services,Nifty 100
+ITC,ITC Ltd.,Fast Moving Consumer Goods,Nifty 100
+IOC,Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,Nifty 100
+IRFC,Indian Railway Finance Corporation Ltd.,Financial Services,Nifty 100
+INFY,Infosys Ltd.,Information Technology,Nifty 100
+INDIGO,InterGlobe Aviation Ltd.,Services,Nifty 100
+JSWSTEEL,JSW Steel Ltd.,Metals & Mining,Nifty 100
+JINDALSTEL,Jindal Steel Ltd.,Metals & Mining,Nifty 100
+JIOFIN,Jio Financial Services Ltd.,Financial Services,Nifty 100
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,Nifty 100
+LTM,LTM Ltd.,Information Technology,Nifty 100
+LT,Larsen & Toubro Ltd.,Construction,Nifty 100
+M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,Nifty 100
+MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,Nifty 100
+MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,Nifty 100
+MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,Capital Goods,Nifty 100
+MUTHOOTFIN,Muthoot Finance Ltd.,Financial Services,Nifty 100
+NTPC,NTPC Ltd.,Power,Nifty 100
+NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,Nifty 100
+ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,Nifty 100
+PIDILITIND,Pidilite Industries Ltd.,Chemicals,Nifty 100
+POLYCAB,Polycab India Ltd.,Capital Goods,Nifty 100
+PFC,Power Finance Corporation Ltd.,Financial Services,Nifty 100
+POWERGRID,Power Grid Corporation of India Ltd.,Power,Nifty 100
+PNB,Punjab National Bank,Financial Services,Nifty 100
+RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,Nifty 100
+SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,Nifty 100
+MOTHERSON,Samvardhana Motherson International Ltd.,Automobile and Auto Components,Nifty 100
+SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,Nifty 100
+ENRIN,Siemens Energy India Ltd.,Capital Goods,Nifty 100
+SIEMENS,Siemens Ltd.,Capital Goods,Nifty 100
+SOLARINDS,Solar Industries India Ltd.,Chemicals,Nifty 100
+SBIN,State Bank of India,Financial Services,Nifty 100
+SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,Nifty 100
+TVSMOTOR,TVS Motor Company Ltd.,Automobile and Auto Components,Nifty 100
+TATACAP,Tata Capital Ltd.,Financial Services,Nifty 100
+TCS,Tata Consultancy Services Ltd.,Information Technology,Nifty 100
+TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,Nifty 100
+TMCV,Tata Motors Ltd.,Capital Goods,Nifty 100
+TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,Nifty 100
+TATAPOWER,Tata Power Co. Ltd.,Power,Nifty 100
+TATASTEEL,Tata Steel Ltd.,Metals & Mining,Nifty 100
+TECHM,Tech Mahindra Ltd.,Information Technology,Nifty 100
+TITAN,Titan Company Ltd.,Consumer Durables,Nifty 100
+TORNTPHARM,Torrent Pharmaceuticals Ltd.,Healthcare,Nifty 100
+TRENT,Trent Ltd.,Consumer Services,Nifty 100
+ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,Nifty 100
+UNIONBANK,Union Bank of India,Financial Services,Nifty 100
+VBL,Varun Beverages Ltd.,Fast Moving Consumer Goods,Nifty 100
+VAML,Vedanta Aluminium Metal Ltd.,Metals & Mining,Nifty 100
+VEDL,Vedanta Ltd.,Metals & Mining,Nifty 100
+IDEA,Vodafone Idea Ltd.,Telecommunication,Nifty 100
+WIPRO,Wipro Ltd.,Information Technology,Nifty 100
+ZYDUSLIFE,Zydus Lifesciences Ltd.,Healthcare,Nifty 100
+360ONE,360 ONE WAM Ltd.,Financial Services,Midcap 150
+AIAENG,AIA Engineering Ltd.,Capital Goods,Midcap 150
+APLAPOLLO,APL Apollo Tubes Ltd.,Capital Goods,Midcap 150
+AUBANK,AU Small Finance Bank Ltd.,Financial Services,Midcap 150
+ABBOTINDIA,Abbott India Ltd.,Healthcare,Midcap 150
+ATGL,Adani Total Gas Ltd.,Oil Gas & Consumable Fuels,Midcap 150
+ABCAPITAL,Aditya Birla Capital Ltd.,Financial Services,Midcap 150
+AJANTPHARM,Ajanta Pharmaceuticals Ltd.,Healthcare,Midcap 150
+ALKEM,Alkem Laboratories Ltd.,Healthcare,Midcap 150
+ANTHEM,Anthem Biosciences Ltd.,Healthcare,Midcap 150
+APARINDS,Apar Industries Ltd.,Capital Goods,Midcap 150
+ASHOKLEY,Ashok Leyland Ltd.,Capital Goods,Midcap 150
+ASTERDM,Aster DM Quality Care Ltd.,Healthcare,Midcap 150
+ASTRAL,Astral Ltd.,Capital Goods,Midcap 150
+AUROPHARMA,Aurobindo Pharma Ltd.,Healthcare,Midcap 150
+AIIL,Authum Investment & Infrastructure Ltd.,Financial Services,Midcap 150
+BAJAJHFL,Bajaj Housing Finance Ltd.,Financial Services,Midcap 150
+BALKRISIND,Balkrishna Industries Ltd.,Automobile and Auto Components,Midcap 150
+BANKINDIA,Bank of India,Financial Services,Midcap 150
+MAHABANK,Bank of Maharashtra,Financial Services,Midcap 150
+BERGEPAINT,Berger Paints India Ltd.,Consumer Durables,Midcap 150
+BDL,Bharat Dynamics Ltd.,Capital Goods,Midcap 150
+BHARATFORG,Bharat Forge Ltd.,Automobile and Auto Components,Midcap 150
+BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,Midcap 150
+BHARTIHEXA,Bharti Hexacom Ltd.,Telecommunication,Midcap 150
+GROWW,Billionbrains Garage Ventures Ltd.,Financial Services,Midcap 150
+BIOCON,Biocon Ltd.,Healthcare,Midcap 150
+BLUESTARCO,Blue Star Ltd.,Consumer Durables,Midcap 150
+CRISIL,CRISIL Ltd.,Financial Services,Midcap 150
+COCHINSHIP,Cochin Shipyard Ltd.,Capital Goods,Midcap 150
+COFORGE,Coforge Ltd.,Information Technology,Midcap 150
+COLPAL,Colgate Palmolive (India) Ltd.,Fast Moving Consumer Goods,Midcap 150
+CONCOR,Container Corporation of India Ltd.,Services,Midcap 150
+COROMANDEL,Coromandel International Ltd.,Chemicals,Midcap 150
+DABUR,Dabur India Ltd.,Fast Moving Consumer Goods,Midcap 150
+DALBHARAT,Dalmia Bharat Ltd.,Construction Materials,Midcap 150
+DIXON,Dixon Technologies (India) Ltd.,Consumer Durables,Midcap 150
+EMBASSY,EMBASSY OFFICE PARKS REIT,Realty,Midcap 150
+ENDURANCE,Endurance Technologies Ltd.,Automobile and Auto Components,Midcap 150
+ESCORTS,Escorts Kubota Ltd.,Capital Goods,Midcap 150
+EXIDEIND,Exide Industries Ltd.,Automobile and Auto Components,Midcap 150
+NYKAA,FSN E-Commerce Ventures Ltd.,Consumer Services,Midcap 150
+FEDERALBNK,Federal Bank Ltd.,Financial Services,Midcap 150
+FACT,Fertilisers and Chemicals Travancore Ltd.,Chemicals,Midcap 150
+FORTIS,Fortis Healthcare Ltd.,Healthcare,Midcap 150
+GVT&D,GE Vernova T&D India Ltd.,Capital Goods,Midcap 150
+GMRAIRPORT,GMR Airports Ltd.,Services,Midcap 150
+GICRE,General Insurance Corporation of India,Financial Services,Midcap 150
+GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,Healthcare,Midcap 150
+GLENMARK,Glenmark Pharmaceuticals Ltd.,Healthcare,Midcap 150
+MEDANTA,Global Health Ltd.,Healthcare,Midcap 150
+GODFRYPHLP,Godfrey Phillips India Ltd.,Fast Moving Consumer Goods,Midcap 150
+GODREJIND,Godrej Industries Ltd.,Diversified,Midcap 150
+GODREJPROP,Godrej Properties Ltd.,Realty,Midcap 150
+FLUOROCHEM,Gujarat Fluorochemicals Ltd.,Chemicals,Midcap 150
+HDBFS,HDB Financial Services Ltd.,Financial Services,Midcap 150
+HAVELLS,Havells India Ltd.,Consumer Durables,Midcap 150
+HEROMOTOCO,Hero MotoCorp Ltd.,Automobile and Auto Components,Midcap 150
+HEXT,Hexaware Technologies Ltd.,Information Technology,Midcap 150
+HINDCOPPER,Hindustan Copper Ltd.,Metals & Mining,Midcap 150
+HINDPETRO,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,Midcap 150
+HUDCO,Housing & Urban Development Corporation Ltd.,Financial Services,Midcap 150
+ICICILIFE,ICICI Life Insurance Ltd.,Financial Services,Midcap 150
+ICICIGI,ICICI Lombard General Insurance Company Ltd.,Financial Services,Midcap 150
+ICICIAMC,ICICI Prudential Asset Management Company Ltd.,Financial Services,Midcap 150
+IDFCFIRSTB,IDFC First Bank Ltd.,Financial Services,Midcap 150
+ITCHOTELS,ITC Hotels Ltd.,Consumer Services,Midcap 150
+INDIANB,Indian Bank,Financial Services,Midcap 150
+INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,Midcap 150
+IOB,Indian Overseas Bank,Financial Services,Midcap 150
+IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,Consumer Services,Midcap 150
+IREDA,Indian Renewable Energy Development Agency Ltd.,Financial Services,Midcap 150
+INDUSTOWER,Indus Towers Ltd.,Telecommunication,Midcap 150
+INDUSINDBK,IndusInd Bank Ltd.,Financial Services,Midcap 150
+NAUKRI,Info Edge (India) Ltd.,Consumer Services,Midcap 150
+IPCALAB,Ipca Laboratories Ltd.,Healthcare,Midcap 150
+JKCEMENT,J.K. Cement Ltd.,Construction Materials,Midcap 150
+JSWENERGY,JSW Energy Ltd.,Power,Midcap 150
+JSWINFRA,JSW Infrastructure Ltd.,Services,Midcap 150
+JSL,Jindal Stainless Ltd.,Metals & Mining,Midcap 150
+JUBLFOOD,Jubilant Foodworks Ltd.,Consumer Services,Midcap 150
+KPRMILL,K.P.R. Mill Ltd.,Textiles,Midcap 150
+KEI,KEI Industries Ltd.,Capital Goods,Midcap 150
+KALYANKJIL,Kalyan Jewellers India Ltd.,Consumer Durables,Midcap 150
+LTF,L&T Finance Ltd.,Financial Services,Midcap 150
+LTTS,L&T Technology Services Ltd.,Information Technology,Midcap 150
+LGEINDIA,LG Electronics India Ltd.,Consumer Durables,Midcap 150
+LICHSGFIN,LIC Housing Finance Ltd.,Financial Services,Midcap 150
+LAURUSLABS,Laurus Labs Ltd.,Healthcare,Midcap 150
+LENSKART,Lenskart Solutions Ltd.,Consumer Services,Midcap 150
+LICI,Life Insurance Corporation of India,Financial Services,Midcap 150
+LINDEINDIA,Linde India Ltd.,Chemicals,Midcap 150
+LLOYDSME,Lloyds Metals And Energy Ltd.,Metals & Mining,Midcap 150
+LODHA,Lodha Developers Ltd.,Realty,Midcap 150
+LUPIN,Lupin Ltd.,Healthcare,Midcap 150
+MRF,MRF Ltd.,Automobile and Auto Components,Midcap 150
+M&MFIN,Mahindra & Mahindra Financial Services Ltd.,Financial Services,Midcap 150
+MANKIND,Mankind Pharma Ltd.,Healthcare,Midcap 150
+MARICO,Marico Ltd.,Fast Moving Consumer Goods,Midcap 150
+MFSL,Max Financial Services Ltd.,Financial Services,Midcap 150
+MEESHO,Meesho Ltd.,Consumer Services,Midcap 150
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,Financial Services,Midcap 150
+MPHASIS,MphasiS Ltd.,Information Technology,Midcap 150
+MCX,Multi Commodity Exchange of India Ltd.,Financial Services,Midcap 150
+NHPC,NHPC Ltd.,Power,Midcap 150
+NLCINDIA,NLC India Ltd.,Power,Midcap 150
+NMDC,NMDC Ltd.,Metals & Mining,Midcap 150
+NTPCGREEN,NTPC Green Energy Ltd.,Power,Midcap 150
+NH,Narayana Hrudayalaya Ltd.,Healthcare,Midcap 150
+NATIONALUM,National Aluminium Co. Ltd.,Metals & Mining,Midcap 150
+NAM-INDIA,Nippon Life India Asset Management Ltd.,Financial Services,Midcap 150
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,Midcap 150
+OIL,Oil India Ltd.,Oil Gas & Consumable Fuels,Midcap 150
+PAYTM,One 97 Communications Ltd.,Financial Services,Midcap 150
+OFSS,Oracle Financial Services Software Ltd.,Information Technology,Midcap 150
+POLICYBZR,PB Fintech Ltd.,Financial Services,Midcap 150
+PIIND,PI Industries Ltd.,Chemicals,Midcap 150
+PAGEIND,Page Industries Ltd.,Textiles,Midcap 150
+PATANJALI,Patanjali Foods Ltd.,Fast Moving Consumer Goods,Midcap 150
+PERSISTENT,Persistent Systems Ltd.,Information Technology,Midcap 150
+PETRONET,Petronet LNG Ltd.,Oil Gas & Consumable Fuels,Midcap 150
+PHOENIXLTD,Phoenix Mills Ltd.,Realty,Midcap 150
+PIRAMALFIN,Piramal Finance Ltd.,Financial Services,Midcap 150
+PREMIERENE,Premier Energies Ltd.,Capital Goods,Midcap 150
+PRESTIGE,Prestige Estates Projects Ltd.,Realty,Midcap 150
+RECLTD,REC Ltd.,Financial Services,Midcap 150
+RADICO,Radico Khaitan Ltd,Fast Moving Consumer Goods,Midcap 150
+RVNL,Rail Vikas Nigam Ltd.,Construction,Midcap 150
+SBICARD,SBI Cards and Payment Services Ltd.,Financial Services,Midcap 150
+SRF,SRF Ltd.,Chemicals,Midcap 150
+SCHAEFFLER,Schaeffler India Ltd.,Automobile and Auto Components,Midcap 150
+SHREECEM,Shree Cement Ltd.,Construction Materials,Midcap 150
+SAIL,Steel Authority of India Ltd.,Metals & Mining,Midcap 150
+SUNDARMFIN,Sundaram Finance Ltd.,Financial Services,Midcap 150
+SUPREMEIND,Supreme Industries Ltd.,Capital Goods,Midcap 150
+SUZLON,Suzlon Energy Ltd.,Capital Goods,Midcap 150
+SWIGGY,Swiggy Ltd.,Consumer Services,Midcap 150
+TATACOMM,Tata Communications Ltd.,Telecommunication,Midcap 150
+TATAINVEST,Tata Investment Corporation Ltd.,Financial Services,Midcap 150
+THERMAX,Thermax Ltd.,Capital Goods,Midcap 150
+TORNTPOWER,Torrent Power Ltd.,Power,Midcap 150
+TIINDIA,Tube Investments of India Ltd.,Automobile and Auto Components,Midcap 150
+UNOMINDA,UNO Minda Ltd.,Automobile and Auto Components,Midcap 150
+UPL,UPL Ltd.,Chemicals,Midcap 150
+UBL,United Breweries Ltd.,Fast Moving Consumer Goods,Midcap 150
+UNITDSPR,United Spirits Ltd.,Fast Moving Consumer Goods,Midcap 150
+VMM,Vishal Mega Mart Ltd.,Consumer Services,Midcap 150
+VOLTAS,Voltas Ltd.,Consumer Durables,Midcap 150
+WAAREEENER,Waaree Energies Ltd.,Capital Goods,Midcap 150
+YESBANK,Yes Bank Ltd.,Financial Services,Midcap 150
