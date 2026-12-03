@@ -25,8 +25,10 @@ UNIVERSE_CACHE = DATA / "universe.csv"
 OUT = DATA / "technicals.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 
+# Order matters: a stock keeps the first index it appears in.
 INDEX_LISTS = {
-    "Nifty 100": "ind_nifty100list.csv",
+    "Nifty 50": "ind_nifty50list.csv",
+    "Nifty Next 50": "ind_niftynext50list.csv",
     "Midcap 150": "ind_niftymidcap150list.csv",
 }
 LIST_HOSTS = [
