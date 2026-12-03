@@ -72,7 +72,29 @@ def plan(s: dict) -> dict:
         "i_entry": tick(c), "i_stop": tick(c - 0.5 * atr),
         "i_target1": tick(c + 0.5 * atr), "i_target2": tick(c + 0.8 * atr),
         "i_hold": "Same day only. Exit by 3:15 PM even if no target or stop is hit.",
+        **holding(s),
     }
+
+
+def holding(s: dict) -> dict:
+    """Signal for a stock you already own: trailing stop-loss and Hold / Book profit / Exit."""
+    c, atr = s.get("close"), s.get("atr14")
+    if not c or not atr:
+        return {}
+    sup, sma50 = s.get("support_20d") or 0, s.get("sma50")
+    rsi, trend = s.get("rsi14") or 50, s.get("trend") or ""
+    trail = max((sup - 0.3 * atr) if sup else c - 2.5 * atr, c - 2.5 * atr)
+    if trend == "Downtrend" or c < trail:
+        sig = "Exit: the chart has turned down"
+    elif rsi > 75:
+        sig = "Book some profit: overbought, keep the rest with the trailing stop"
+    elif sma50 and c < sma50:
+        sig = "Caution: below the 50-day average, keep a strict stop"
+    elif trend == "Uptrend":
+        sig = "Hold: uptrend intact"
+    else:
+        sig = "Hold, watch closely: moving sideways"
+    return {"hold_signal": sig, "trail_stop": tick(trail)}
 
 
 def main() -> None:

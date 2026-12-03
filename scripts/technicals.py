@@ -23,6 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 UNIVERSE_CACHE = DATA / "universe.csv"
 OUT = DATA / "technicals.json"
+SECTORS_OUT = DATA / "sectors.json"
+EVENTS_OUT = DATA / "events.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 
 # Order matters: a stock keeps the first index it appears in.
@@ -179,6 +181,54 @@ def download(tickers: list[str]) -> dict[str, pd.DataFrame]:
     return out
 
 
+def sectors(stocks: list[dict]) -> list[dict]:
+    """Average moves and share of uptrends per NSE industry."""
+    df = pd.DataFrame(stocks)
+    out = []
+    for ind, g in df.groupby("industry"):
+        out.append({
+            "industry": ind, "n": int(len(g)),
+            "chg_1d": r(g["chg_1d_pct"].mean()), "chg_5d": r(g["chg_5d_pct"].mean()),
+            "chg_1m": r(g["chg_1m_pct"].mean()),
+            "up_pct": r((g["trend"] == "Uptrend").mean() * 100, 0),
+            "avg_score": r(g["tech_score"].mean(), 1),
+            "leaders": ", ".join(g.sort_values("chg_5d_pct", ascending=False)["symbol"].head(3)),
+        })
+    return sorted(out, key=lambda s: s["chg_5d"] or 0, reverse=True)
+
+
+def _date(v):
+    """First date-like value from a yfinance calendar entry, as YYYY-MM-DD."""
+    if v is None:
+        return None
+    if isinstance(v, (list, tuple)):
+        v = v[0] if v else None
+    try:
+        return pd.Timestamp(v).strftime("%Y-%m-%d") if v is not None and not pd.isna(v) else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def events(symbols: list[str]) -> list[dict]:
+    """Next results (earnings) date and ex-dividend date from Yahoo, best effort."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(sym):
+        try:
+            cal = yf.Ticker(f"{sym}.NS").calendar or {}
+            if isinstance(cal, pd.DataFrame):
+                cal = cal.iloc[:, 0].to_dict() if not cal.empty else {}
+            return {"symbol": sym, "results_date": _date(cal.get("Earnings Date")),
+                    "ex_dividend_date": _date(cal.get("Ex-Dividend Date")),
+                    "dividend_date": _date(cal.get("Dividend Date"))}
+        except Exception:  # noqa: BLE001
+            return None
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        rows = [x for x in ex.map(one, symbols) if x and (x["results_date"] or x["ex_dividend_date"])]
+    return rows
+
+
 def main() -> None:
     uni = fetch_universe()
     tickers = [f"{s}.NS" for s in uni["symbol"]]
@@ -207,6 +257,16 @@ def main() -> None:
         "stocks": stocks,
     }, indent=1))
     print(f"wrote {OUT} with {len(stocks)} stocks, {len(failed)} failed")
+    stamp = {"generated_at": datetime.now(IST).isoformat(timespec="minutes"),
+             "price_date": max(s["as_of"] for s in stocks)}
+    SECTORS_OUT.write_text(json.dumps({**stamp, "sectors": sectors(stocks)}, indent=1))
+    try:
+        ev = events([s["symbol"] for s in stocks])
+        EVENTS_OUT.write_text(json.dumps({**stamp, "source": "Yahoo Finance calendar (best effort)",
+                                          "events": ev}, indent=1))
+        print(f"wrote {EVENTS_OUT} with {len(ev)} stocks")
+    except Exception as e:  # noqa: BLE001
+        print(f"events skipped: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":
