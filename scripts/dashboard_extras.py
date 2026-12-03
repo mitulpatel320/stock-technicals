@@ -73,7 +73,7 @@ def cmd_track(picks_path, tech_path):
                "last_close": later[-1][4] if later else None, "last_date": later[-1][0] if later else None}
         start = None
         for i, c in enumerate(later[:3]):
-            _, o, h, l, cl, _v = c
+            _, o, h, l, cl = c[:5]
             if l <= hi and h >= lo:
                 row["entry"], start = min(max(o, lo), hi), i
                 break
@@ -84,7 +84,7 @@ def cmd_track(picks_path, tech_path):
         e, cur_stop, half_done, result, status = row["entry"], stop, False, None, "Open"
         days = 0
         for c in later[start:]:
-            _, o, h, l, cl, _v = c
+            _, o, h, l, cl = c[:5]
             days += 1
             if l <= cur_stop:
                 result = (0.5 * (t1 - e) + 0.5 * (cur_stop - e)) / e * 100 if half_done else (cur_stop - e) / e * 100

@@ -151,10 +151,13 @@ def analyse(df: pd.DataFrame) -> dict | None:
         "support_20d": r(support), "resistance_20d": r(resistance),
         "trend": trend, "tech_score": r(score, 1),
         "closes_60d": [r(x) for x in c.tail(60).tolist()],
-        # 60 daily candles: [date, open, high, low, close, volume]
-        "candles_60d": [[d.strftime("%Y-%m-%d"), r(o), r(hh), r(ll), r(cc), int(vv) if not math.isnan(vv) else None]
-                        for d, o, hh, ll, cc, vv in zip(df.index[-60:], df["Open"].tail(60), h.tail(60),
-                                                        l.tail(60), c.tail(60), v.tail(60).astype(float))],
+        # 60 daily candles: [date, open, high, low, close, volume, sma20, sma50, sma200, rsi14]
+        "candles_60d": [[d.strftime("%Y-%m-%d"), r(o), r(hh), r(ll), r(cc), int(vv) if not math.isnan(vv) else None,
+                         r(m20), r(m50), r(m200), r(rs, 1)]
+                        for d, o, hh, ll, cc, vv, m20, m50, m200, rs in zip(
+                            df.index[-60:], df["Open"].tail(60), h.tail(60), l.tail(60), c.tail(60),
+                            v.tail(60).astype(float), c.rolling(20).mean().tail(60), c.rolling(50).mean().tail(60),
+                            c.rolling(200).mean().tail(60), rsi(c).tail(60))],
     }
 
 
