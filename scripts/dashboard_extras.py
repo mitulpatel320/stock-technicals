@@ -13,6 +13,8 @@ file, same date and symbol), replay the daily candles that came after the pick d
     and moves the stop to entry; a high at target 2 exits the rest ("Target 2 hit");
   - after 10 trading days in the trade, exit at that day's close ("Time up").
 Return is the average of the two halves, in % of the entry price.
+Also, for every pick, ret_5d: the % move from the pick-day close to the close 5 trading days
+later (null until 5 days have passed) -- "was the call right?" whether or not it was traded.
 """
 import json
 import sys
@@ -70,7 +72,9 @@ def cmd_track(picks_path, tech_path):
                "rank": p.get("rank"), "score": p.get("score"), "entry_low": lo, "entry_high": hi,
                "stop": stop, "target1": t1, "target2": t2, "entry": None, "exit": None,
                "status": "Waiting", "return_pct": None, "days_held": 0,
-               "last_close": later[-1][4] if later else None, "last_date": later[-1][0] if later else None}
+               "last_close": later[-1][4] if later else None, "last_date": later[-1][0] if later else None,
+               "pick_close": t.get("close"), "close_5d": later[4][4] if len(later) >= 5 else None,
+               "ret_5d": round((later[4][4] - t["close"]) / t["close"] * 100, 2) if len(later) >= 5 and t.get("close") else None}
         start = None
         for i, c in enumerate(later[:3]):
             _, o, h, l, cl = c[:5]
