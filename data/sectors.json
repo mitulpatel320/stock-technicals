@@ -1,196 +1,196 @@
 {
- "generated_at": "2026-12-08T06:18+05:30",
- "price_date": "2026-12-04",
+ "generated_at": "2026-12-08T17:54+05:30",
+ "price_date": "2026-12-08",
  "sectors": [
   {
+   "industry": "Information Technology",
+   "n": 12,
+   "chg_1d": 0.62,
+   "chg_5d": 3.52,
+   "chg_1m": 3.81,
+   "up_pct": 58.0,
+   "avg_score": 7.6,
+   "leaders": "COFORGE, HCLTECH, INFY"
+  },
+  {
    "industry": "Healthcare",
-   "n": 23,
-   "chg_1d": -0.46,
-   "chg_5d": 2.73,
-   "chg_1m": 9.28,
-   "up_pct": 57.0,
-   "avg_score": 6.8,
-   "leaders": "DIVISLAB, GLENMARK, AUROPHARMA"
-  },
-  {
-   "industry": "Capital Goods",
-   "n": 27,
-   "chg_1d": -1.1,
-   "chg_5d": 1.65,
-   "chg_1m": 1.1,
-   "up_pct": 15.0,
-   "avg_score": 4.0,
-   "leaders": "APARINDS, ENRIN, HAL"
-  },
-  {
-   "industry": "Consumer Services",
-   "n": 13,
-   "chg_1d": -0.54,
-   "chg_5d": 0.57,
-   "chg_1m": 5.72,
-   "up_pct": 62.0,
-   "avg_score": 5.5,
-   "leaders": "ITCHOTELS, MEESHO, TRENT"
-  },
-  {
-   "industry": "Telecommunication",
-   "n": 5,
+   "n": 24,
    "chg_1d": -0.1,
-   "chg_5d": 0.48,
-   "chg_1m": -3.63,
-   "up_pct": 40.0,
-   "avg_score": 3.6,
-   "leaders": "IDEA, TATACOMM, INDUSTOWER"
-  },
-  {
-   "industry": "Textiles",
-   "n": 2,
-   "chg_1d": -1.21,
-   "chg_5d": 0.28,
-   "chg_1m": -3.37,
-   "up_pct": 50.0,
-   "avg_score": 4.2,
-   "leaders": "PAGEIND, KPRMILL"
-  },
-  {
-   "industry": "Consumer Durables",
-   "n": 9,
-   "chg_1d": -0.98,
-   "chg_5d": 0.16,
-   "chg_1m": 8.9,
-   "up_pct": 33.0,
-   "avg_score": 5.9,
-   "leaders": "KALYANKJIL, BERGEPAINT, ASIANPAINT"
+   "chg_5d": 2.41,
+   "chg_1m": 8.34,
+   "up_pct": 58.0,
+   "avg_score": 7.2,
+   "leaders": "LAURUSLABS, FORTIS, IPCALAB"
   },
   {
    "industry": "Chemicals",
    "n": 9,
-   "chg_1d": -0.7,
-   "chg_5d": 0.13,
-   "chg_1m": 4.26,
+   "chg_1d": 1.2,
+   "chg_5d": 1.2,
+   "chg_1m": 5.16,
    "up_pct": 33.0,
-   "avg_score": 5.2,
-   "leaders": "FLUOROCHEM, SOLARINDS, SRF"
+   "avg_score": 5.5,
+   "leaders": "FLUOROCHEM, SRF, COROMANDEL"
   },
   {
-   "industry": "Information Technology",
-   "n": 12,
-   "chg_1d": 1.25,
-   "chg_5d": 0.03,
-   "chg_1m": -0.25,
+   "industry": "Consumer Durables",
+   "n": 9,
+   "chg_1d": 1.6,
+   "chg_5d": 1.06,
+   "chg_1m": 6.3,
+   "up_pct": 44.0,
+   "avg_score": 6.2,
+   "leaders": "VOLTAS, BLUESTARCO, DIXON"
+  },
+  {
+   "industry": "Textiles",
+   "n": 2,
+   "chg_1d": 0.94,
+   "chg_5d": 0.98,
+   "chg_1m": -1.98,
    "up_pct": 50.0,
-   "avg_score": 6.4,
-   "leaders": "LTTS, COFORGE, OFSS"
+   "avg_score": 5.2,
+   "leaders": "KPRMILL, PAGEIND"
   },
   {
    "industry": "Oil Gas & Consumable Fuels",
    "n": 10,
-   "chg_1d": 0.45,
-   "chg_5d": -0.22,
-   "chg_1m": 2.59,
+   "chg_1d": 0.77,
+   "chg_5d": 0.51,
+   "chg_1m": 1.22,
    "up_pct": 20.0,
-   "avg_score": 4.0,
-   "leaders": "PETRONET, GAIL, IOC"
-  },
-  {
-   "industry": "Financial Services",
-   "n": 60,
-   "chg_1d": 0.5,
-   "chg_5d": -0.27,
-   "chg_1m": 9.74,
-   "up_pct": 35.0,
-   "avg_score": 4.7,
-   "leaders": "TATAINVEST, GROWW, KOTAKBANK"
-  },
-  {
-   "industry": "Services",
-   "n": 5,
-   "chg_1d": 0.31,
-   "chg_5d": -0.35,
-   "chg_1m": 6.01,
-   "up_pct": 60.0,
-   "avg_score": 5.8,
-   "leaders": "ADANIPORTS, GMRAIRPORT, JSWINFRA"
-  },
-  {
-   "industry": "Automobile and Auto Components",
-   "n": 18,
-   "chg_1d": -0.62,
-   "chg_5d": -0.5,
-   "chg_1m": 5.66,
-   "up_pct": 33.0,
    "avg_score": 4.5,
-   "leaders": "BOSCHLTD, UNOMINDA, BHARATFORG"
-  },
-  {
-   "industry": "Realty",
-   "n": 7,
-   "chg_1d": 0.36,
-   "chg_5d": -0.52,
-   "chg_1m": 12.26,
-   "up_pct": 86.0,
-   "avg_score": 7.9,
-   "leaders": "OBEROIRLTY, PHOENIXLTD, PRESTIGE"
-  },
-  {
-   "industry": "Fast Moving Consumer Goods",
-   "n": 15,
-   "chg_1d": 0.47,
-   "chg_5d": -0.54,
-   "chg_1m": 6.68,
-   "up_pct": 20.0,
-   "avg_score": 5.3,
-   "leaders": "HINDUNILVR, VBL, GODREJCP"
-  },
-  {
-   "industry": "Diversified",
-   "n": 1,
-   "chg_1d": -0.81,
-   "chg_5d": -0.78,
-   "chg_1m": 9.14,
-   "up_pct": 0.0,
-   "avg_score": 2.5,
-   "leaders": "GODREJIND"
+   "leaders": "GAIL, IOC, PETRONET"
   },
   {
    "industry": "Metals & Mining",
    "n": 14,
-   "chg_1d": -0.45,
-   "chg_5d": -1.19,
-   "chg_1m": -1.37,
+   "chg_1d": 0.25,
+   "chg_5d": 0.38,
+   "chg_1m": -3.73,
    "up_pct": 7.0,
-   "avg_score": 1.8,
-   "leaders": "VAML, ADANIENT, NMDC"
+   "avg_score": 3.4,
+   "leaders": "LLOYDSME, VAML, NATIONALUM"
+  },
+  {
+   "industry": "Automobile and Auto Components",
+   "n": 18,
+   "chg_1d": 0.99,
+   "chg_5d": -0.25,
+   "chg_1m": 1.59,
+   "up_pct": 33.0,
+   "avg_score": 5.2,
+   "leaders": "BHARATFORG, BOSCHLTD, UNOMINDA"
+  },
+  {
+   "industry": "Capital Goods",
+   "n": 27,
+   "chg_1d": 1.1,
+   "chg_5d": -0.41,
+   "chg_1m": -0.27,
+   "up_pct": 11.0,
+   "avg_score": 4.3,
+   "leaders": "APARINDS, KEI, ASHOKLEY"
+  },
+  {
+   "industry": "Fast Moving Consumer Goods",
+   "n": 15,
+   "chg_1d": 0.07,
+   "chg_5d": -0.55,
+   "chg_1m": 4.56,
+   "up_pct": 20.0,
+   "avg_score": 5.1,
+   "leaders": "HINDUNILVR, VBL, RADICO"
+  },
+  {
+   "industry": "Telecommunication",
+   "n": 5,
+   "chg_1d": -0.86,
+   "chg_5d": -0.65,
+   "chg_1m": -3.43,
+   "up_pct": 40.0,
+   "avg_score": 3.9,
+   "leaders": "TATACOMM, IDEA, INDUSTOWER"
   },
   {
    "industry": "Construction",
    "n": 2,
-   "chg_1d": -0.51,
-   "chg_5d": -1.24,
-   "chg_1m": 2.51,
+   "chg_1d": 0.59,
+   "chg_5d": -0.98,
+   "chg_1m": -0.15,
    "up_pct": 0.0,
-   "avg_score": 3.2,
+   "avg_score": 3.8,
    "leaders": "LT, RVNL"
   },
   {
+   "industry": "Financial Services",
+   "n": 60,
+   "chg_1d": 0.18,
+   "chg_5d": -1.12,
+   "chg_1m": 4.4,
+   "up_pct": 37.0,
+   "avg_score": 4.9,
+   "leaders": "BANKINDIA, BANKBARODA, GROWW"
+  },
+  {
+   "industry": "Services",
+   "n": 5,
+   "chg_1d": -0.27,
+   "chg_5d": -1.34,
+   "chg_1m": -0.74,
+   "up_pct": 60.0,
+   "avg_score": 4.6,
+   "leaders": "ADANIPORTS, INDIGO, JSWINFRA"
+  },
+  {
+   "industry": "Realty",
+   "n": 7,
+   "chg_1d": 1.83,
+   "chg_5d": -1.43,
+   "chg_1m": 6.03,
+   "up_pct": 86.0,
+   "avg_score": 7.6,
+   "leaders": "PHOENIXLTD, EMBASSY, DLF"
+  },
+  {
    "industry": "Power",
-   "n": 10,
-   "chg_1d": -1.09,
-   "chg_5d": -1.31,
-   "chg_1m": -2.71,
+   "n": 11,
+   "chg_1d": -0.3,
+   "chg_5d": -1.55,
+   "chg_1m": -5.02,
    "up_pct": 0.0,
-   "avg_score": 1.8,
-   "leaders": "NHPC, TORNTPOWER, ADANIENSOL"
+   "avg_score": 2.0,
+   "leaders": "TORNTPOWER, ADANIENSOL, ADANIGREEN"
+  },
+  {
+   "industry": "Consumer Services",
+   "n": 13,
+   "chg_1d": 0.17,
+   "chg_5d": -1.77,
+   "chg_1m": 2.29,
+   "up_pct": 62.0,
+   "avg_score": 5.2,
+   "leaders": "MEESHO, NYKAA, ETERNAL"
   },
   {
    "industry": "Construction Materials",
    "n": 6,
-   "chg_1d": -2.0,
-   "chg_5d": -4.13,
-   "chg_1m": 1.21,
-   "up_pct": 17.0,
-   "avg_score": 2.6,
-   "leaders": "DALBHARAT, GRASIM, SHREECEM"
+   "chg_1d": 0.85,
+   "chg_5d": -3.67,
+   "chg_1m": -2.44,
+   "up_pct": 33.0,
+   "avg_score": 3.8,
+   "leaders": "GRASIM, ULTRACEMCO, DALBHARAT"
+  },
+  {
+   "industry": "Diversified",
+   "n": 1,
+   "chg_1d": -0.91,
+   "chg_5d": -5.71,
+   "chg_1m": 4.69,
+   "up_pct": 0.0,
+   "avg_score": 2.5,
+   "leaders": "GODREJIND"
   }
  ]
 }
