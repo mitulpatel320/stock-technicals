@@ -1,14 +1,8 @@
 {
- "generated_at": "2026-12-11T10:18+05:30",
+ "generated_at": "2026-12-11T22:41+05:30",
  "price_date": "2026-12-11",
  "source": "Yahoo Finance calendar (best effort)",
  "events": [
-  {
-   "symbol": "APOLLOHOSP",
-   "results_date": "2027-02-10",
-   "ex_dividend_date": "2026-08-14",
-   "dividend_date": null
-  },
   {
    "symbol": "CIPLA",
    "results_date": "2027-01-21",
@@ -16,9 +10,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "ETERNAL",
+   "symbol": "INDIGO",
    "results_date": "2027-01-21",
-   "ex_dividend_date": null,
+   "ex_dividend_date": "2025-08-13",
    "dividend_date": null
   },
   {
@@ -28,9 +22,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "GAIL",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-09-02",
+   "symbol": "PIDILITIND",
+   "results_date": "2027-02-03",
+   "ex_dividend_date": "2026-07-23",
+   "dividend_date": null
+  },
+  {
+   "symbol": "MOTHERSON",
+   "results_date": "2027-02-10",
+   "ex_dividend_date": "2026-07-14",
    "dividend_date": null
   },
   {
@@ -58,12 +58,6 @@
    "dividend_date": null
   },
   {
-   "symbol": "MAHABANK",
-   "results_date": null,
-   "ex_dividend_date": "2026-06-05",
-   "dividend_date": null
-  },
-  {
    "symbol": "COFORGE",
    "results_date": "2027-01-21",
    "ex_dividend_date": "2026-08-03",
@@ -76,15 +70,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "GLENMARK",
-   "results_date": "2027-01-29",
-   "ex_dividend_date": "2026-08-31",
-   "dividend_date": null
-  },
-  {
    "symbol": "LTTS",
    "results_date": "2027-01-14",
    "ex_dividend_date": "2026-10-27",
+   "dividend_date": null
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "results_date": "2027-01-22",
+   "ex_dividend_date": "2026-11-06",
    "dividend_date": null
   },
   {
@@ -97,6 +91,12 @@
    "symbol": "PERSISTENT",
    "results_date": "2027-01-19",
    "ex_dividend_date": "2026-07-27",
+   "dividend_date": null
+  },
+  {
+   "symbol": "PETRONET",
+   "results_date": "2027-02-11",
+   "ex_dividend_date": "2026-11-06",
    "dividend_date": null
   },
   {
@@ -136,18 +136,6 @@
    "dividend_date": null
   },
   {
-   "symbol": "TORNTPHARM",
-   "results_date": "2027-02-12",
-   "ex_dividend_date": "2026-05-29",
-   "dividend_date": null
-  },
-  {
-   "symbol": "ANTHEM",
-   "results_date": null,
-   "ex_dividend_date": "2026-06-25",
-   "dividend_date": null
-  },
-  {
    "symbol": "GLAXO",
    "results_date": null,
    "ex_dividend_date": "2026-05-29",
@@ -160,14 +148,20 @@
    "dividend_date": null
   },
   {
-   "symbol": "AXISBANK",
-   "results_date": "2027-01-25",
-   "ex_dividend_date": "2026-07-10",
+   "symbol": "KPRMILL",
+   "results_date": "2027-02-09",
+   "ex_dividend_date": "2026-07-20",
    "dividend_date": null
   },
   {
-   "symbol": "DRREDDY",
-   "results_date": "2027-01-21",
+   "symbol": "APOLLOHOSP",
+   "results_date": "2027-02-10",
+   "ex_dividend_date": "2026-08-14",
+   "dividend_date": null
+  },
+  {
+   "symbol": "AXISBANK",
+   "results_date": "2027-01-25",
    "ex_dividend_date": "2026-07-10",
    "dividend_date": null
   },
@@ -184,21 +178,45 @@
    "dividend_date": null
   },
   {
-   "symbol": "INDIGO",
-   "results_date": "2027-01-21",
-   "ex_dividend_date": "2025-08-13",
-   "dividend_date": null
-  },
-  {
    "symbol": "KOTAKBANK",
    "results_date": "2027-01-23",
    "ex_dividend_date": "2026-07-17",
    "dividend_date": null
   },
   {
-   "symbol": "MOTHERSON",
-   "results_date": "2027-02-10",
-   "ex_dividend_date": "2026-07-14",
+   "symbol": "DLF",
+   "results_date": "2027-01-14",
+   "ex_dividend_date": "2026-07-27",
+   "dividend_date": null
+  },
+  {
+   "symbol": "PNB",
+   "results_date": "2027-01-19",
+   "ex_dividend_date": "2026-06-12",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-03-30",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "results_date": "2027-02-12",
+   "ex_dividend_date": "2026-05-29",
+   "dividend_date": null
+  },
+  {
+   "symbol": "UNIONBANK",
+   "results_date": "2027-01-14",
+   "ex_dividend_date": "2026-07-03",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BANKINDIA",
+   "results_date": null,
+   "ex_dividend_date": "2026-05-29",
    "dividend_date": null
   },
   {
@@ -226,18 +244,6 @@
    "dividend_date": null
   },
   {
-   "symbol": "MOTILALOFS",
-   "results_date": null,
-   "ex_dividend_date": "2026-01-30",
-   "dividend_date": null
-  },
-  {
-   "symbol": "PETRONET",
-   "results_date": "2027-02-11",
-   "ex_dividend_date": "2026-11-06",
-   "dividend_date": null
-  },
-  {
    "symbol": "UNOMINDA",
    "results_date": "2027-02-04",
    "ex_dividend_date": "2026-05-29",
@@ -247,6 +253,12 @@
    "symbol": "BSE",
    "results_date": null,
    "ex_dividend_date": "2026-07-10",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "results_date": "2027-01-27",
+   "ex_dividend_date": "2026-06-30",
    "dividend_date": null
   },
   {
@@ -268,27 +280,21 @@
    "dividend_date": null
   },
   {
+   "symbol": "SBIN",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-05-15",
+   "dividend_date": null
+  },
+  {
    "symbol": "BAJAJHLDNG",
    "results_date": "2027-02-04",
    "ex_dividend_date": "2026-09-21",
    "dividend_date": null
   },
   {
-   "symbol": "BANKBARODA",
-   "results_date": "2027-01-29",
-   "ex_dividend_date": "2026-06-05",
-   "dividend_date": null
-  },
-  {
    "symbol": "LTM",
    "results_date": "2027-01-18",
    "ex_dividend_date": "2026-10-23",
-   "dividend_date": null
-  },
-  {
-   "symbol": "PIDILITIND",
-   "results_date": "2027-02-03",
-   "ex_dividend_date": "2026-07-23",
    "dividend_date": null
   },
   {
@@ -304,9 +310,21 @@
    "dividend_date": null
   },
   {
+   "symbol": "ANTHEM",
+   "results_date": null,
+   "ex_dividend_date": "2026-06-25",
+   "dividend_date": null
+  },
+  {
    "symbol": "ASTERDM",
    "results_date": null,
    "ex_dividend_date": "2026-04-02",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BHEL",
+   "results_date": "2027-01-19",
+   "ex_dividend_date": "2026-07-17",
    "dividend_date": null
   },
   {
@@ -316,15 +334,33 @@
    "dividend_date": null
   },
   {
-   "symbol": "KPRMILL",
-   "results_date": "2027-02-09",
-   "ex_dividend_date": "2026-07-20",
+   "symbol": "HEROMOTOCO",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-07-24",
    "dividend_date": null
   },
   {
-   "symbol": "NHPC",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-08-12",
+   "symbol": "HINDPETRO",
+   "results_date": "2027-01-20",
+   "ex_dividend_date": "2026-08-14",
+   "dividend_date": null
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "results_date": "2027-01-21",
+   "ex_dividend_date": "2026-06-25",
+   "dividend_date": null
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "results_date": null,
+   "ex_dividend_date": "2026-09-11",
+   "dividend_date": null
+  },
+  {
+   "symbol": "OBEROIRLTY",
+   "results_date": "2027-01-18",
+   "ex_dividend_date": "2026-10-23",
    "dividend_date": null
   },
   {
@@ -334,15 +370,33 @@
    "dividend_date": null
   },
   {
+   "symbol": "PRESTIGE",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-08-13",
+   "dividend_date": null
+  },
+  {
    "symbol": "SRF",
    "results_date": "2027-01-20",
    "ex_dividend_date": "2026-07-28",
    "dividend_date": null
   },
   {
-   "symbol": "DLF",
-   "results_date": "2027-01-14",
-   "ex_dividend_date": "2026-07-27",
+   "symbol": "ETERNAL",
+   "results_date": "2027-01-21",
+   "ex_dividend_date": null,
+   "dividend_date": null
+  },
+  {
+   "symbol": "DIVISLAB",
+   "results_date": "2027-02-06",
+   "ex_dividend_date": "2026-07-24",
+   "dividend_date": null
+  },
+  {
+   "symbol": "GAIL",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-09-02",
    "dividend_date": null
   },
   {
@@ -352,27 +406,21 @@
    "dividend_date": null
   },
   {
-   "symbol": "PNB",
-   "results_date": "2027-01-19",
-   "ex_dividend_date": "2026-06-12",
+   "symbol": "ABCAPITAL",
+   "results_date": "2027-02-03",
+   "ex_dividend_date": null,
    "dividend_date": null
   },
   {
-   "symbol": "UNIONBANK",
-   "results_date": "2027-01-14",
-   "ex_dividend_date": "2026-07-03",
-   "dividend_date": null
-  },
-  {
-   "symbol": "BANKINDIA",
+   "symbol": "MAHABANK",
    "results_date": null,
-   "ex_dividend_date": "2026-05-29",
+   "ex_dividend_date": "2026-06-05",
    "dividend_date": null
   },
   {
-   "symbol": "FLUOROCHEM",
-   "results_date": "2027-02-11",
-   "ex_dividend_date": "2026-09-17",
+   "symbol": "GLENMARK",
+   "results_date": "2027-01-29",
+   "ex_dividend_date": "2026-08-31",
    "dividend_date": null
   },
   {
@@ -382,9 +430,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "LAURUSLABS",
-   "results_date": "2027-01-22",
-   "ex_dividend_date": "2026-11-06",
+   "symbol": "NH",
+   "results_date": null,
+   "ex_dividend_date": "2026-07-17",
    "dividend_date": null
   },
   {
@@ -394,8 +442,14 @@
    "dividend_date": null
   },
   {
-   "symbol": "BAJFINANCE",
-   "results_date": "2027-01-27",
+   "symbol": "ASIANPAINT",
+   "results_date": "2027-01-19",
+   "ex_dividend_date": "2026-11-04",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "results_date": "2027-02-04",
    "ex_dividend_date": "2026-06-30",
    "dividend_date": null
   },
@@ -406,9 +460,21 @@
    "dividend_date": null
   },
   {
+   "symbol": "HDFCLIFE",
+   "results_date": "2027-01-14",
+   "ex_dividend_date": "2026-06-19",
+   "dividend_date": null
+  },
+  {
    "symbol": "ITC",
    "results_date": "2027-01-28",
    "ex_dividend_date": "2026-05-27",
+   "dividend_date": null
+  },
+  {
+   "symbol": "LT",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-05-22",
    "dividend_date": null
   },
   {
@@ -460,9 +526,27 @@
    "dividend_date": null
   },
   {
+   "symbol": "CHOLAFIN",
+   "results_date": "2027-01-29",
+   "ex_dividend_date": "2026-07-21",
+   "dividend_date": null
+  },
+  {
+   "symbol": "HDFCAMC",
+   "results_date": "2027-01-14",
+   "ex_dividend_date": "2026-06-05",
+   "dividend_date": null
+  },
+  {
    "symbol": "IOC",
    "results_date": "2027-02-04",
    "ex_dividend_date": "2026-08-14",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BALKRISIND",
+   "results_date": "2027-01-27",
+   "ex_dividend_date": "2026-11-11",
    "dividend_date": null
   },
   {
@@ -484,75 +568,27 @@
    "dividend_date": null
   },
   {
-   "symbol": "HINDPETRO",
-   "results_date": "2027-01-20",
-   "ex_dividend_date": "2026-08-14",
+   "symbol": "IDFCFIRSTB",
+   "results_date": "2027-01-23",
+   "ex_dividend_date": "2026-08-07",
    "dividend_date": null
   },
   {
-   "symbol": "INDUSINDBK",
+   "symbol": "INDIANB",
    "results_date": "2027-01-21",
+   "ex_dividend_date": "2026-06-10",
+   "dividend_date": null
+  },
+  {
+   "symbol": "LICI",
+   "results_date": "2027-02-04",
    "ex_dividend_date": "2026-06-25",
    "dividend_date": null
   },
   {
-   "symbol": "KALYANKJIL",
-   "results_date": null,
-   "ex_dividend_date": "2026-09-11",
-   "dividend_date": null
-  },
-  {
-   "symbol": "OBEROIRLTY",
-   "results_date": "2027-01-18",
-   "ex_dividend_date": "2026-10-23",
-   "dividend_date": null
-  },
-  {
-   "symbol": "PRESTIGE",
+   "symbol": "LODHA",
    "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-08-13",
-   "dividend_date": null
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "results_date": "2027-02-05",
-   "ex_dividend_date": "2026-08-04",
-   "dividend_date": null
-  },
-  {
-   "symbol": "DIVISLAB",
-   "results_date": "2027-02-06",
-   "ex_dividend_date": "2026-07-24",
-   "dividend_date": null
-  },
-  {
-   "symbol": "APARINDS",
-   "results_date": null,
-   "ex_dividend_date": "2026-09-11",
-   "dividend_date": null
-  },
-  {
-   "symbol": "NH",
-   "results_date": null,
-   "ex_dividend_date": "2026-07-17",
-   "dividend_date": null
-  },
-  {
-   "symbol": "ADANIPORTS",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-06-12",
-   "dividend_date": null
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "results_date": "2027-01-19",
-   "ex_dividend_date": "2026-11-04",
-   "dividend_date": null
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "results_date": "2027-02-03",
-   "ex_dividend_date": "2026-07-24",
+   "ex_dividend_date": "2026-08-07",
    "dividend_date": null
   },
   {
@@ -562,51 +598,57 @@
    "dividend_date": null
   },
   {
-   "symbol": "LT",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-05-22",
-   "dividend_date": null
-  },
-  {
-   "symbol": "SBIN",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-05-15",
-   "dividend_date": null
-  },
-  {
-   "symbol": "CHOLAFIN",
+   "symbol": "BANKBARODA",
    "results_date": "2027-01-29",
-   "ex_dividend_date": "2026-07-21",
-   "dividend_date": null
-  },
-  {
-   "symbol": "HDFCAMC",
-   "results_date": "2027-01-14",
    "ex_dividend_date": "2026-06-05",
    "dividend_date": null
   },
   {
-   "symbol": "SIEMENS",
-   "results_date": "2027-02-03",
-   "ex_dividend_date": "2026-07-29",
+   "symbol": "BOSCHLTD",
+   "results_date": "2027-02-05",
+   "ex_dividend_date": "2026-08-04",
    "dividend_date": null
   },
   {
-   "symbol": "TVSMOTOR",
+   "symbol": "FLUOROCHEM",
+   "results_date": "2027-02-11",
+   "ex_dividend_date": "2026-09-17",
+   "dividend_date": null
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "results_date": null,
+   "ex_dividend_date": "2026-01-30",
+   "dividend_date": null
+  },
+  {
+   "symbol": "ADANIPORTS",
    "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-03-30",
+   "ex_dividend_date": "2026-06-12",
    "dividend_date": null
   },
   {
-   "symbol": "ABCAPITAL",
+   "symbol": "BAJAJ-AUTO",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-05-29",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BHARTIARTL",
    "results_date": "2027-02-03",
-   "ex_dividend_date": null,
+   "ex_dividend_date": "2026-07-24",
    "dividend_date": null
   },
   {
-   "symbol": "BALKRISIND",
-   "results_date": "2027-01-27",
-   "ex_dividend_date": "2026-11-11",
+   "symbol": "DRREDDY",
+   "results_date": "2027-01-21",
+   "ex_dividend_date": "2026-07-10",
+   "dividend_date": null
+  },
+  {
+   "symbol": "BPCL",
+   "results_date": "2027-01-21",
+   "ex_dividend_date": "2026-02-02",
    "dividend_date": null
   },
   {
@@ -622,15 +664,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "BHEL",
-   "results_date": "2027-01-19",
-   "ex_dividend_date": "2026-07-17",
-   "dividend_date": null
-  },
-  {
    "symbol": "BIOCON",
    "results_date": "2027-02-04",
    "ex_dividend_date": "2026-07-03",
+   "dividend_date": null
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "results_date": "2027-01-14",
+   "ex_dividend_date": "2026-08-14",
    "dividend_date": null
   },
   {
@@ -640,21 +682,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "HEROMOTOCO",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-07-24",
-   "dividend_date": null
-  },
-  {
-   "symbol": "IDFCFIRSTB",
-   "results_date": "2027-01-23",
-   "ex_dividend_date": "2026-08-07",
-   "dividend_date": null
-  },
-  {
-   "symbol": "INDIANB",
-   "results_date": "2027-01-21",
-   "ex_dividend_date": "2026-06-10",
+   "symbol": "GODREJPROP",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-07-28",
    "dividend_date": null
   },
   {
@@ -667,12 +697,6 @@
    "symbol": "LICHSGFIN",
    "results_date": "2027-01-28",
    "ex_dividend_date": "2026-08-21",
-   "dividend_date": null
-  },
-  {
-   "symbol": "LODHA",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-08-07",
    "dividend_date": null
   },
   {
@@ -718,15 +742,21 @@
    "dividend_date": null
   },
   {
+   "symbol": "VOLTAS",
+   "results_date": "2027-01-29",
+   "ex_dividend_date": "2026-06-12",
+   "dividend_date": null
+  },
+  {
    "symbol": "YESBANK",
    "results_date": "2027-01-16",
    "ex_dividend_date": "2019-06-03",
    "dividend_date": null
   },
   {
-   "symbol": "AJANTPHARM",
+   "symbol": "APARINDS",
    "results_date": null,
-   "ex_dividend_date": "2026-08-05",
+   "ex_dividend_date": "2026-09-11",
    "dividend_date": null
   },
   {
@@ -736,9 +766,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "MPHASIS",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-07-08",
+   "symbol": "JSWINFRA",
+   "results_date": null,
+   "ex_dividend_date": "2026-06-18",
    "dividend_date": null
   },
   {
@@ -748,27 +778,69 @@
    "dividend_date": null
   },
   {
+   "symbol": "DMART",
+   "results_date": "2027-01-07",
+   "ex_dividend_date": null,
+   "dividend_date": null
+  },
+  {
    "symbol": "BRITANNIA",
    "results_date": "2027-02-09",
    "ex_dividend_date": "2026-07-31",
    "dividend_date": null
   },
   {
-   "symbol": "GODREJPROP",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-07-28",
+   "symbol": "HINDZINC",
+   "results_date": "2027-01-29",
+   "ex_dividend_date": "2026-04-30",
    "dividend_date": null
   },
   {
-   "symbol": "VOLTAS",
-   "results_date": "2027-01-29",
+   "symbol": "SIEMENS",
+   "results_date": "2027-02-03",
+   "ex_dividend_date": "2026-07-29",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TATACAP",
+   "results_date": null,
+   "ex_dividend_date": "2026-07-27",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TMCV",
+   "results_date": null,
    "ex_dividend_date": "2026-06-12",
+   "dividend_date": null
+  },
+  {
+   "symbol": "MRF",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-11-17",
+   "dividend_date": null
+  },
+  {
+   "symbol": "NHPC",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-08-12",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TMPV",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-06-19",
    "dividend_date": null
   },
   {
    "symbol": "MAZDOCK",
    "results_date": null,
    "ex_dividend_date": "2026-11-03",
+   "dividend_date": null
+  },
+  {
+   "symbol": "AJANTPHARM",
+   "results_date": null,
+   "ex_dividend_date": "2026-08-05",
    "dividend_date": null
   },
   {
@@ -784,39 +856,21 @@
    "dividend_date": null
   },
   {
-   "symbol": "FEDERALBNK",
-   "results_date": "2027-01-14",
-   "ex_dividend_date": "2026-08-14",
+   "symbol": "ESCORTS",
+   "results_date": "2027-02-10",
+   "ex_dividend_date": "2026-07-03",
+   "dividend_date": null
+  },
+  {
+   "symbol": "MPHASIS",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-07-08",
    "dividend_date": null
   },
   {
    "symbol": "PAYTM",
    "results_date": "2027-01-28",
    "ex_dividend_date": null,
-   "dividend_date": null
-  },
-  {
-   "symbol": "HDFCLIFE",
-   "results_date": "2027-01-14",
-   "ex_dividend_date": "2026-06-19",
-   "dividend_date": null
-  },
-  {
-   "symbol": "NTPC",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-11-06",
-   "dividend_date": null
-  },
-  {
-   "symbol": "DMART",
-   "results_date": "2027-01-07",
-   "ex_dividend_date": null,
-   "dividend_date": null
-  },
-  {
-   "symbol": "VAML",
-   "results_date": null,
-   "ex_dividend_date": "2026-08-05",
    "dividend_date": null
   },
   {
@@ -832,27 +886,33 @@
    "dividend_date": null
   },
   {
+   "symbol": "GICRE",
+   "results_date": null,
+   "ex_dividend_date": "2026-09-04",
+   "dividend_date": null
+  },
+  {
    "symbol": "GODREJIND",
    "results_date": "2027-02-10",
    "ex_dividend_date": "2019-08-02",
    "dividend_date": null
   },
   {
-   "symbol": "MRF",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-11-17",
+   "symbol": "JSWENERGY",
+   "results_date": "2027-01-21",
+   "ex_dividend_date": "2026-06-05",
    "dividend_date": null
   },
   {
-   "symbol": "TMPV",
-   "results_date": "2027-02-11",
-   "ex_dividend_date": "2026-06-19",
+   "symbol": "SUNDARMFIN",
+   "results_date": "2027-02-01",
+   "ex_dividend_date": "2026-07-06",
    "dividend_date": null
   },
   {
-   "symbol": "ESCORTS",
-   "results_date": "2027-02-10",
-   "ex_dividend_date": "2026-07-03",
+   "symbol": "CUMMINSIND",
+   "results_date": "2027-02-03",
+   "ex_dividend_date": "2026-07-17",
    "dividend_date": null
   },
   {
@@ -862,15 +922,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "JSWINFRA",
-   "results_date": null,
-   "ex_dividend_date": "2026-06-18",
-   "dividend_date": null
-  },
-  {
    "symbol": "LLOYDSME",
    "results_date": null,
    "ex_dividend_date": "2026-06-12",
+   "dividend_date": null
+  },
+  {
+   "symbol": "NAM-INDIA",
+   "results_date": null,
+   "ex_dividend_date": "2026-10-28",
    "dividend_date": null
   },
   {
@@ -886,9 +946,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "BAJAJFINSV",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-06-30",
+   "symbol": "NTPC",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-11-06",
    "dividend_date": null
   },
   {
@@ -916,9 +976,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "TATACAP",
-   "results_date": null,
-   "ex_dividend_date": "2026-07-27",
+   "symbol": "IRFC",
+   "results_date": "2027-01-18",
+   "ex_dividend_date": "2026-10-23",
+   "dividend_date": null
+  },
+  {
+   "symbol": "JINDALSTEL",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-08-21",
    "dividend_date": null
   },
   {
@@ -934,9 +1000,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "GICRE",
-   "results_date": null,
-   "ex_dividend_date": "2026-09-04",
+   "symbol": "HAVELLS",
+   "results_date": "2027-01-26",
+   "ex_dividend_date": "2026-05-22",
    "dividend_date": null
   },
   {
@@ -964,12 +1030,6 @@
    "dividend_date": null
   },
   {
-   "symbol": "LICI",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-06-25",
-   "dividend_date": null
-  },
-  {
    "symbol": "LINDEINDIA",
    "results_date": "2027-02-09",
    "ex_dividend_date": "2026-08-06",
@@ -982,33 +1042,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "PATANJALI",
-   "results_date": "2027-02-11",
-   "ex_dividend_date": "2026-12-11",
-   "dividend_date": null
-  },
-  {
    "symbol": "SHREECEM",
    "results_date": "2027-02-04",
    "ex_dividend_date": "2026-07-17",
    "dividend_date": null
   },
   {
-   "symbol": "SUNDARMFIN",
-   "results_date": "2027-02-01",
-   "ex_dividend_date": "2026-07-06",
-   "dividend_date": null
-  },
-  {
    "symbol": "UPL",
    "results_date": "2027-02-01",
    "ex_dividend_date": "2026-07-17",
-   "dividend_date": null
-  },
-  {
-   "symbol": "BAJAJ-AUTO",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-05-29",
    "dividend_date": null
   },
   {
@@ -1024,15 +1066,21 @@
    "dividend_date": null
   },
   {
-   "symbol": "CUMMINSIND",
-   "results_date": "2027-02-03",
-   "ex_dividend_date": "2026-07-17",
-   "dividend_date": null
-  },
-  {
    "symbol": "POLYCAB",
    "results_date": "2027-01-14",
    "ex_dividend_date": "2026-06-19",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TATAPOWER",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-06-23",
+   "dividend_date": null
+  },
+  {
+   "symbol": "IDEA",
+   "results_date": "2027-01-27",
+   "ex_dividend_date": "2016-09-22",
    "dividend_date": null
   },
   {
@@ -1054,9 +1102,9 @@
    "dividend_date": null
   },
   {
-   "symbol": "JSWENERGY",
-   "results_date": "2027-01-21",
-   "ex_dividend_date": "2026-06-05",
+   "symbol": "JUBLFOOD",
+   "results_date": "2027-02-02",
+   "ex_dividend_date": "2026-07-17",
    "dividend_date": null
   },
   {
@@ -1066,15 +1114,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "NLCINDIA",
-   "results_date": null,
-   "ex_dividend_date": "2026-11-12",
-   "dividend_date": null
-  },
-  {
    "symbol": "NATIONALUM",
    "results_date": "2027-01-28",
    "ex_dividend_date": "2026-11-06",
+   "dividend_date": null
+  },
+  {
+   "symbol": "OIL",
+   "results_date": "2027-02-10",
+   "ex_dividend_date": "2026-11-20",
    "dividend_date": null
   },
   {
@@ -1108,6 +1156,12 @@
    "dividend_date": null
   },
   {
+   "symbol": "SHRIRAMFIN",
+   "results_date": "2027-01-22",
+   "ex_dividend_date": "2026-10-29",
+   "dividend_date": null
+  },
+  {
    "symbol": "ADANIENSOL",
    "results_date": "2027-01-21",
    "ex_dividend_date": null,
@@ -1120,33 +1174,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "BPCL",
-   "results_date": "2027-01-21",
-   "ex_dividend_date": "2026-02-02",
-   "dividend_date": null
-  },
-  {
-   "symbol": "HINDZINC",
-   "results_date": "2027-01-29",
-   "ex_dividend_date": "2026-04-30",
+   "symbol": "AMBUJACEM",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-06-12",
    "dividend_date": null
   },
   {
    "symbol": "HYUNDAI",
    "results_date": null,
    "ex_dividend_date": "2026-08-05",
-   "dividend_date": null
-  },
-  {
-   "symbol": "IRFC",
-   "results_date": "2027-01-18",
-   "ex_dividend_date": "2026-10-23",
-   "dividend_date": null
-  },
-  {
-   "symbol": "JINDALSTEL",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-08-21",
    "dividend_date": null
   },
   {
@@ -1162,27 +1198,21 @@
    "dividend_date": null
   },
   {
-   "symbol": "TMCV",
-   "results_date": null,
-   "ex_dividend_date": "2026-06-12",
-   "dividend_date": null
-  },
-  {
-   "symbol": "TATAPOWER",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-06-23",
-   "dividend_date": null
-  },
-  {
    "symbol": "VBL",
    "results_date": "2027-02-02",
    "ex_dividend_date": "2026-11-05",
    "dividend_date": null
   },
   {
-   "symbol": "IDEA",
-   "results_date": "2027-01-27",
-   "ex_dividend_date": "2016-09-22",
+   "symbol": "VAML",
+   "results_date": null,
+   "ex_dividend_date": "2026-08-05",
+   "dividend_date": null
+  },
+  {
+   "symbol": "VEDL",
+   "results_date": "2027-01-28",
+   "ex_dividend_date": "2026-10-14",
    "dividend_date": null
   },
   {
@@ -1228,6 +1258,12 @@
    "dividend_date": null
   },
   {
+   "symbol": "HUDCO",
+   "results_date": null,
+   "ex_dividend_date": "2026-11-11",
+   "dividend_date": null
+  },
+  {
    "symbol": "ICICIAMC",
    "results_date": null,
    "ex_dividend_date": "2026-10-21",
@@ -1258,21 +1294,21 @@
    "dividend_date": null
   },
   {
-   "symbol": "JUBLFOOD",
-   "results_date": "2027-02-02",
-   "ex_dividend_date": "2026-07-17",
+   "symbol": "M&MFIN",
+   "results_date": "2027-01-29",
+   "ex_dividend_date": "2026-07-13",
    "dividend_date": null
   },
   {
-   "symbol": "NAM-INDIA",
+   "symbol": "NLCINDIA",
    "results_date": null,
-   "ex_dividend_date": "2026-10-28",
+   "ex_dividend_date": "2026-11-12",
    "dividend_date": null
   },
   {
-   "symbol": "OIL",
-   "results_date": "2027-02-10",
-   "ex_dividend_date": "2026-11-20",
+   "symbol": "NMDC",
+   "results_date": "2027-02-03",
+   "ex_dividend_date": "2026-10-05",
    "dividend_date": null
   },
   {
@@ -1306,12 +1342,6 @@
    "dividend_date": null
   },
   {
-   "symbol": "TIINDIA",
-   "results_date": "2027-02-04",
-   "ex_dividend_date": "2026-08-07",
-   "dividend_date": null
-  },
-  {
    "symbol": "WAAREEENER",
    "results_date": null,
    "ex_dividend_date": "2026-09-11",
@@ -1330,12 +1360,6 @@
    "dividend_date": null
   },
   {
-   "symbol": "SHRIRAMFIN",
-   "results_date": "2027-01-22",
-   "ex_dividend_date": "2026-10-29",
-   "dividend_date": null
-  },
-  {
    "symbol": "TATASTEEL",
    "results_date": "2027-01-28",
    "ex_dividend_date": "2026-06-12",
@@ -1345,18 +1369,6 @@
    "symbol": "ADANIPOWER",
    "results_date": "2027-01-28",
    "ex_dividend_date": null,
-   "dividend_date": null
-  },
-  {
-   "symbol": "AMBUJACEM",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-06-12",
-   "dividend_date": null
-  },
-  {
-   "symbol": "VEDL",
-   "results_date": "2027-01-28",
-   "ex_dividend_date": "2026-10-14",
    "dividend_date": null
   },
   {
@@ -1396,33 +1408,15 @@
    "dividend_date": null
   },
   {
-   "symbol": "HAVELLS",
-   "results_date": "2027-01-26",
-   "ex_dividend_date": "2026-05-22",
-   "dividend_date": null
-  },
-  {
    "symbol": "HINDCOPPER",
    "results_date": null,
    "ex_dividend_date": "2026-09-16",
    "dividend_date": null
   },
   {
-   "symbol": "HUDCO",
-   "results_date": null,
-   "ex_dividend_date": "2026-11-11",
-   "dividend_date": null
-  },
-  {
-   "symbol": "M&MFIN",
-   "results_date": "2027-01-29",
-   "ex_dividend_date": "2026-07-13",
-   "dividend_date": null
-  },
-  {
-   "symbol": "NMDC",
-   "results_date": "2027-02-03",
-   "ex_dividend_date": "2026-10-05",
+   "symbol": "PATANJALI",
+   "results_date": "2027-02-11",
+   "ex_dividend_date": "2026-12-11",
    "dividend_date": null
   },
   {
@@ -1447,6 +1441,12 @@
    "symbol": "SUZLON",
    "results_date": "2027-02-04",
    "ex_dividend_date": "2008-07-17",
+   "dividend_date": null
+  },
+  {
+   "symbol": "TIINDIA",
+   "results_date": "2027-02-04",
+   "ex_dividend_date": "2026-08-07",
    "dividend_date": null
   }
  ]
