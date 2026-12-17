@@ -4,7 +4,7 @@
   python scripts/dashboard_extras.py events DATE SYMBOL [SYMBOL ...]  > events_today.json
   python scripts/dashboard_extras.py track PICKS_JSON TECH_JSON       > track.json
   python scripts/dashboard_extras.py market DATE                      > market_today.json
-  python scripts/dashboard_extras.py portfolio DATE OLD_PORTFOLIO_JSON > portfolio.json
+  python scripts/dashboard_extras.py portfolio DATE OLD_PORTFOLIO_JSON [EXCLUDE,SYMS] > portfolio.json
                                       (OLD_PORTFOLIO_JSON = the dashboard's current portfolio file, or a missing path)
 
 track: for every past "buy"/"more" pick that has a chart plan (from the dashboard's tech
@@ -74,13 +74,15 @@ def cmd_market(day):
     return [{"date": day, "price_date": m["price_date"], **n, "closes": closes, "sma50_series": s50, "sma200_series": s200}]
 
 
-def cmd_portfolio(day, old_path, size=15, per_industry=3):
+def cmd_portfolio(day, old_path, size=15, per_industry=3, exclude=()):
     """Monthly quality-momentum portfolio.
 
     On the first run of a month: from the scan's quality universe, take stocks in an Uptrend with a
     chart score of 5 or more, rank by momentum score (6 and 12-month return over volatility), and keep
     the top `size`, at most `per_industry` from one industry. Stocks kept from last month carry their
     entry price; new ones enter at today's close; ones that left are listed as dropped.
+    EXCLUDE: symbols that failed the quality checks (loss-making, high debt, pledge, ASM/GSM, red flags);
+    they are skipped at a rebalance.
     Later in the month the list stays fixed; prices, trend and returns are refreshed, and a stock that
     turns to a Downtrend is flagged with an exit alert.
     """
@@ -126,8 +128,9 @@ def cmd_portfolio(day, old_path, size=15, per_industry=3):
 
     # new month: rebalance
     picks, per = [], {}
+    excl = {x.strip().upper() for x in exclude if x.strip()}
     cands = [s for s in stocks.values() if s.get("trend") == "Uptrend" and (s.get("tech_score") or 0) >= 5
-             and s.get("mom_score") is not None]
+             and s.get("mom_score") is not None and s["symbol"].upper() not in excl]
     for s in sorted(cands, key=lambda s: s["mom_score"], reverse=True):
         ind = s.get("industry") or "Other"
         if per.get(ind, 0) >= per_industry:
@@ -258,7 +261,8 @@ def main():
     elif cmd == "market":
         res = cmd_market(sys.argv[2])
     elif cmd == "portfolio":
-        res = cmd_portfolio(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+        excl = sys.argv[4].split(",") if len(sys.argv) > 4 else ()
+        res = cmd_portfolio(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None, exclude=excl)
     elif cmd == "track":
         res = cmd_track(sys.argv[2], sys.argv[3])
     else:
