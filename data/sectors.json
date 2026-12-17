@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:56+05:30",
+ "generated_at": "2026-12-17T07:27+05:30",
  "price_date": "2026-12-15",
  "sectors": [
   {
@@ -64,12 +64,12 @@
   },
   {
    "industry": "Financial Services",
-   "n": 60,
-   "chg_1d": -0.37,
-   "chg_5d": -0.3,
-   "chg_1m": -0.28,
-   "up_pct": 38.0,
-   "avg_score": 4.7,
+   "n": 59,
+   "chg_1d": -0.39,
+   "chg_5d": -0.38,
+   "chg_1m": -0.34,
+   "up_pct": 39.0,
+   "avg_score": 4.6,
    "leaders": "NAM-INDIA, MOTILALOFS, HDBFS"
   },
   {

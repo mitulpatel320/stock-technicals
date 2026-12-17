@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:56+05:30",
+ "generated_at": "2026-12-17T07:27+05:30",
  "price_date": "2026-12-15",
  "source": "Yahoo Finance calendar (best effort)",
  "events": [
@@ -288,12 +288,6 @@
   {
    "symbol": "HDFCBANK",
    "results_date": "2027-01-16",
-   "ex_dividend_date": "2026-06-19",
-   "dividend_date": null
-  },
-  {
-   "symbol": "HDFCLIFE",
-   "results_date": "2027-01-14",
    "ex_dividend_date": "2026-06-19",
    "dividend_date": null
   },
