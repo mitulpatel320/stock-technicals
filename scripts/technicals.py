@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 UNIVERSE_CACHE = DATA / "universe.csv"
 OUT = DATA / "technicals.json"
+MARKET_OUT = DATA / "market.json"
 SECTORS_OUT = DATA / "sectors.json"
 EVENTS_OUT = DATA / "events.json"
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -110,6 +111,14 @@ def analyse(df: pd.DataFrame) -> dict | None:
     chg1m = (last / c.iloc[-22] - 1) * 100 if len(c) > 22 else np.nan
     hi52, lo52 = h.tail(252).max(), l.tail(252).min()
     support, resistance = l.tail(20).min(), h.tail(20).max()
+    # momentum (NSE-style: 6 and 12-month returns scaled by volatility)
+    def ret_n(n):
+        return (last / c.iloc[-n - 1] - 1) * 100 if len(c) > n else np.nan
+    ret_3m, ret_6m, ret_12m = ret_n(63), ret_n(126), ret_n(252)
+    vol_1y = c.pct_change().tail(252).std() * math.sqrt(252) * 100
+    mom_score = np.nan
+    if vol_1y and not np.isnan(vol_1y) and vol_1y > 0 and not np.isnan(ret_6m) and not np.isnan(ret_12m):
+        mom_score = 0.5 * ret_6m / vol_1y + 0.5 * ret_12m / vol_1y
 
     score = 0.0
     if not np.isnan(sma200) and last > sma200:
@@ -150,6 +159,8 @@ def analyse(df: pd.DataFrame) -> dict | None:
         "pct_from_52w_high": r((last / hi52 - 1) * 100),
         "support_20d": r(support), "resistance_20d": r(resistance),
         "trend": trend, "tech_score": r(score, 1),
+        "ret_3m": r(ret_3m), "ret_6m": r(ret_6m), "ret_12m": r(ret_12m), "vol_1y": r(vol_1y),
+        "mom_score": r(mom_score, 3),
         "closes_60d": [r(x) for x in c.tail(60).tolist()],
         # 60 daily candles: [date, open, high, low, close, volume, sma20, sma50, sma200, rsi14]
         "candles_60d": [[d.strftime("%Y-%m-%d"), r(o), r(hh), r(ll), r(cc), int(vv) if not math.isnan(vv) else None,
@@ -167,7 +178,7 @@ def download(tickers: list[str]) -> dict[str, pd.DataFrame]:
         batch = tickers[i:i + 50]
         for attempt in range(3):
             try:
-                raw = yf.download(batch, period="1y", interval="1d", group_by="ticker",
+                raw = yf.download(batch, period="2y", interval="1d", group_by="ticker",
                                   auto_adjust=True, threads=True, progress=False)
                 for t in batch:
                     try:
@@ -198,6 +209,39 @@ def sectors(stocks: list[dict]) -> list[dict]:
             "leaders": ", ".join(g.sort_values("chg_5d_pct", ascending=False)["symbol"].head(3)),
         })
     return sorted(out, key=lambda s: s["chg_5d"] or 0, reverse=True)
+
+
+def market() -> dict:
+    """Nifty 50 trend for the market filter, and its daily closes for benchmarks."""
+    df = None
+    for attempt in range(3):
+        try:
+            df = yf.download("^NSEI", period="2y", interval="1d", auto_adjust=True, progress=False)
+            if df is not None and not df.empty:
+                break
+        except Exception as e:  # noqa: BLE001
+            print(f"nifty attempt {attempt + 1}: {e}", file=sys.stderr)
+        time.sleep(5)
+    if isinstance(df.columns, pd.MultiIndex):
+        df.columns = df.columns.get_level_values(0)
+    c = df["Close"].dropna()
+    last, sma20, sma50, sma200 = c.iloc[-1], c.rolling(20).mean().iloc[-1], c.rolling(50).mean().iloc[-1], c.rolling(200).mean().iloc[-1]
+    if last > sma50 and sma50 > sma200:
+        regime, note = "On", "Nifty is above its 50-day average, which is above the 200-day: uptrend. Swing trades allowed."
+    elif last < sma200 and last < sma50:
+        regime, note = "Off", "Nifty is below its 50 and 200-day averages: downtrend. No new swing trades; keep to the core and the monthly portfolio."
+    else:
+        regime, note = "Caution", "Nifty is between its averages: mixed trend. Fewer, smaller swing trades; only the strongest setups."
+    return {
+        "generated_at": datetime.now(IST).isoformat(timespec="minutes"),
+        "price_date": c.index[-1].strftime("%Y-%m-%d"),
+        "nifty": {"close": r(last), "sma20": r(sma20), "sma50": r(sma50), "sma200": r(sma200),
+                  "chg_1d": r((last / c.iloc[-2] - 1) * 100), "chg_5d": r((last / c.iloc[-6] - 1) * 100),
+                  "chg_1m": r((last / c.iloc[-22] - 1) * 100), "regime": regime, "regime_note": note},
+        "history": [[d.strftime("%Y-%m-%d"), r(v)] for d, v in c.tail(400).items()],
+        "sma50_history": [[d.strftime("%Y-%m-%d"), r(v)] for d, v in c.rolling(50).mean().tail(120).items()],
+        "sma200_history": [[d.strftime("%Y-%m-%d"), r(v)] for d, v in c.rolling(200).mean().tail(120).items()],
+    }
 
 
 def _date(v):
@@ -260,6 +304,11 @@ def main() -> None:
         "stocks": stocks,
     }, indent=1))
     print(f"wrote {OUT} with {len(stocks)} stocks, {len(failed)} failed")
+    try:
+        MARKET_OUT.write_text(json.dumps(market(), indent=1))
+        print(f"wrote {MARKET_OUT}")
+    except Exception as e:  # noqa: BLE001
+        print(f"market skipped: {e}", file=sys.stderr)
     stamp = {"generated_at": datetime.now(IST).isoformat(timespec="minutes"),
              "price_date": max(s["as_of"] for s in stocks)}
     SECTORS_OUT.write_text(json.dumps({**stamp, "sectors": sectors(stocks)}, indent=1))
